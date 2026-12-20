@@ -11,6 +11,7 @@ Skill AI berbahasa Indonesia untuk menghasilkan respons dan suntingan teks yang 
 - [Fitur Utama](#fitur-utama)
 - [Cara Pasang (Getting Started)](#cara-pasang-getting-started)
 - [Contoh Penggunaan](#contoh-penggunaan)
+- [Kustomisasi](#kustomisasi)
 - [Struktur Proyek](#struktur-proyek)
 - [Lisensi](#lisensi)
 
@@ -31,7 +32,7 @@ Skill AI berbahasa Indonesia untuk menghasilkan respons dan suntingan teks yang 
 ### 1. Via `npx` (Disarankan)
 
 ```bash
-npx skills add <erdypwr>/indo-humanizer
+npx skills add erdypwr/indo-humanizer
 ```
 
 ### 2. Pasang Manual (Antigravity / Agen Lokal)
@@ -54,6 +55,10 @@ Copy-Item -Recurse "skills/indo-humanizer" "$HOME/.gemini/config/skills/indo-hum
 - **Mode Dosen / Kampus:** `/human dosen buatin pesan izin telat ke dosen`
 - **Mode Akademik / Laporan:** `/human formal rapihin paragraf bab 2 laporan PKL ini`
 
+## Kustomisasi
+
+Bagian **Gaya Khas Pengguna** di [SKILL.md](skills/indo-humanizer/SKILL.md#gaya-khas-pengguna-personal-voice) disusun mengikuti gaya ketikan pribadi penulis. Jika ingin menyesuaikan dengan gaya bahasa kamu sendiri (misalnya pilihan kata ganti, partikel, singkatan, atau contoh kalimat referensi), silakan ubah bagian tersebut sebelum memasang atau mengunggah skill.
+
 ## Struktur Proyek
 
 ```text
@@ -61,7 +66,7 @@ Copy-Item -Recurse "skills/indo-humanizer" "$HOME/.gemini/config/skills/indo-hum
 ├── skills/
 │   └── indo-humanizer/
 │       └── SKILL.md               # Definisi utama skill
-├── .gitignore                     # Mengabaikan file sensitif, log, & database lokal
+├── .gitignore                     # Mengabaikan file sensitif, log, & file sementara
 ├── LICENSE                        # Lisensi MIT
 └── README.md                      # Dokumentasi utama
 ```
