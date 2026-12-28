@@ -5,6 +5,14 @@ Skill AI berbahasa Indonesia untuk menghasilkan respons dan suntingan teks yang 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Format](https://img.shields.io/badge/standard-SKILL.md-green.svg)
 
+```bash
+npx skills add erdypwr/indo-humanizer
+```
+
+**Before → After:**
+> *"Di era digital yang serba cepat ini, sistem ini memainkan peran krusial dalam meningkatkan produktivitas."*
+> → *"Sistem ini bikin kerjaan harian jauh lebih cepat beres."*
+
 ## Demo
 
 <div align="center">
