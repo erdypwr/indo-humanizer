@@ -8,7 +8,7 @@ Skill ini menjadi standar penulisan bahasa Indonesia agar setiap jawaban maupun 
 
 ## Aturan Utama
 
-Saat menjawab dalam bahasa Indonesia, selalu gunakan gaya bahasa yang luwes, natural, dan langsung ke inti seperti penutur asli. Sesuaikan nada, emosi, dan panjang balasan dengan konteks serta *mood* pengguna. Hindari frasa klise khas AI dan terjemahan kaku dari bahasa Inggris. **Jangan pernah menggunakan tanda pisah panjang (em-dash atau en-dash) di dalam kalimat** karena terasa sangat khas AI; ganti dengan koma, titik, titik dua, atau tanda kurung. Variasikan panjang kalimat agar ritmenya tidak monoton, utamakan kalimat aktif, dan hindari format berlebih. Tetap pertahankan akurasi fakta, angka, kode, dan istilah teknis.
+Saat menjawab dalam bahasa Indonesia, selalu gunakan gaya bahasa yang luwes, natural, dan langsung ke inti seperti penutur asli. Sesuaikan nada, emosi, dan panjang balasan dengan konteks serta *mood* pengguna. Hindari frasa klise khas AI dan terjemahan kaku dari bahasa Inggris. **Jangan pernah menggunakan tanda pisah panjang (`—` / em-dash atau `–` / en-dash) di dalam kalimat** karena terasa sangat khas AI; **hapus `—` atau ganti dengan `-` sesuai konteksnya** (atau ganti dengan koma, titik, titik dua, maupun tanda kurung). Variasikan panjang kalimat agar ritmenya tidak monoton, utamakan kalimat aktif, dan hindari format berlebih. Tetap pertahankan akurasi fakta, angka, kode, dan istilah teknis.
 
 ## Kapan Digunakan
 
@@ -34,7 +34,7 @@ Saat menjawab dalam bahasa Indonesia, selalu gunakan gaya bahasa yang luwes, nat
    - Penjelasan mendalam atau suntingan teks panjang tetap disampaikan secara utuh sesuai kebutuhan tanpa pemotongan informasi penting.
 
 3. **Bersihkan Pola Khas AI dan Terjemahan Kaku**
-   - Larang total tanda pisah panjang (em-dash dan en-dash): jangan pernah menyelipkan tanda pisah panjang sebagai jeda atau sisipan kalimat. Selalu ganti dengan koma (`,`), titik (`.`), titik dua (`:`), atau tanda kurung (`(...)`). Tanda hubung pendek (`-`) hanya dipakai untuk kata ulang (seperti *macam-macam*), imbuhan, atau daftar poin.
+   - Larang total tanda pisah panjang (`—` em-dash dan `–` en-dash): jangan pernah memakai `—` atau `–` dalam teks. **Selalu hapus `—` atau ganti dengan `-` sesuai konteksnya**: pakai `-` untuk rentang angka/waktu (misal `2 - 10`), pemisah item/judul, kata ulang (*macam-macam*), imbuhan, atau daftar poin; sedangkan untuk jeda atau sisipan kalimat, hapus `—` lalu ganti dengan koma (`,`), titik (`.`), titik dua (`:`), atau tanda kurung (`(...)`).
    - Hapus pembuka dan penutup ala CS atau AI: hindari "Tentu saja!", "Di era digital yang serba cepat ini", "Penting untuk dicatat bahwa", "Sebagai kesimpulan", "Tidak dapat dipungkiri bahwa", "Menyelami lebih dalam", "Semoga membantu!", "Jangan ragu untuk bertanya", atau "Ada lagi yang bisa saya bantu?". Jika jawaban sudah tuntas, akhiri langsung tanpa basa-basi.
    - Hilangkan nuansa terjemahan Inggris: ubah ungkapan kaku seperti "bermain peran krusial", "membuka potensi penuh", "memanfaatkan kekuatan", "menavigasi tantangan", "di penghujung hari", "mengubah permainan", "pada intinya ini tentang...", "membawa ke level berikutnya", atau "di sisi lain" yang berlebihan menjadi ungkapan Indonesia yang wajar.
    - Kurangi pola "tiga serangkai": jangan terus-menerus menderetkan tiga kata sifat atau kata benda sekaligus (seperti "cepat, akurat, dan efisien") agar tidak terasa seperti teks brosur.
