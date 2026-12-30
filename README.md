@@ -1,20 +1,31 @@
-# Indo Humanizer
+<div align="center">
 
-Skill AI berbahasa Indonesia untuk menghasilkan respons dan suntingan teks yang luwes, bebas gaya klise AI (*AI slop*), dan selaras dengan gaya ketikan pribadi penutur asli
+<h1><img src="assets/logo.png" width="44" align="absmiddle" alt="Indo Humanizer Logo" /> Indo Humanizer</h1>
+
+**Skill AI berbahasa Indonesia untuk menghasilkan respons dan suntingan teks yang luwes, bebas gaya klise AI (*AI slop*), dan selaras dengan gaya ketikan pribadi penutur asli**
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Format](https://img.shields.io/badge/standard-SKILL.md-green.svg)
 
-## Demo
-
-<div align="center">
-  <img src="assets/indo-humanizer-demo.gif" alt="Demo Indo Humanizer" width="100%" />
-  <br />
-  <sub><a href="assets/indo-humanizer-demo.mp4">Tonton versi MP4 HD (1280×720)</a></sub>
 </div>
+
+---
+
+```bash
+npx skills add erdypwr/indo-humanizer
+```
+
+**Before → After:**
+> *"Di era digital yang serba cepat ini, sistem ini memainkan peran krusial dalam meningkatkan produktivitas."*
+> → *"Sistem ini bikin kerjaan harian jauh lebih cepat beres."*
+
+## Demo Skill
+
+https://github.com/user-attachments/assets/e37eee9f-1852-4e2f-a4bc-c466f30cd824
 
 ## Daftar Isi
 
+- [Demo Skill](#demo-skill)
 - [Katalog Skill](#katalog-skill)
 - [Fitur Utama](#fitur-utama)
 - [Cara Pasang (Getting Started)](#cara-pasang-getting-started)
@@ -85,10 +96,9 @@ Bagian **Gaya Khas Pengguna** di [SKILL.md](skills/indo-humanizer/SKILL.md#gaya-
 ## Struktur Proyek
 
 ```text
-.
+indo-humanizer/
 ├── assets/
-│   ├── indo-humanizer-demo.gif                # Preview GIF penggunaan skill
-│   └── indo-humanizer-demo.mp4                # Video demo penggunaan skill
+│   └── logo.png                               # Logo Indo Humanizer
 ├── skills/
 │   └── indo-humanizer/
 │       ├── SKILL.md                           # Definisi utama skill
